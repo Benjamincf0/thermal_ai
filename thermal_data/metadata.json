@@ -1,0 +1,8 @@
+{
+  "video_name.mp4": {
+    "frame_count": 4,
+    "temp_file": "video1_temps.npy",
+    "duration_sec": 15.0,
+    "subject_number": "1"
+  }
+}
